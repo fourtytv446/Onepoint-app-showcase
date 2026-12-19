@@ -2,7 +2,7 @@
 A brief showcase of a casual game app on Google Play
 <div align="center">
 
-<img src="assets/feature%20graphic.png" alt="1Point Banner" width="100%" />
+<img src="/feature%20graphic.png" alt="1Point Banner" width="100%" />
 
 # 1Point — Cross-Platform Precision Arcade Game
 
